@@ -16,4 +16,15 @@ Open the local URL printed by Vite (normally http://localhost:5173).
 ## Production build
 ```bash
 npm run build
-npm run preview
+
+```
+
+## Fitur
+- Login dengan Firebase Authentication
+- Pembatasan akses berdasarkan peran (admin, ketua RT/RW, warga)
+- Data penduduk dan wilayah
+- Pengajuan surat, pengaduan, dan pengumuman
+- Laporan
+
+## Teknologi
+React, TypeScript, Vite, Tailwind CSS, Firebase (Authentication dan Firestore)
