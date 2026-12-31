@@ -17,7 +17,3 @@ Open the local URL printed by Vite (normally http://localhost:5173).
 ```bash
 npm run build
 npm run preview
-```
-
-## Next stage
-Configure a Firebase project, add Firebase SDK, implement sign-in, and establish secure role-aware data access. File storage will use a replaceable adapter and a genuinely free provider/configuration; no paid billing is enabled by this starter.
